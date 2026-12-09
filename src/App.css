@@ -1,0 +1,15 @@
+.page-shell {
+  min-height: 100vh;
+  padding: 58px 24px 80px;
+  :root {
+  font-family: 'DM Sans', sans-serif;
+  color: #302b3a;
+  background: #fff9f6;
+  background:
+    radial-gradient(circle at top left, #ead8c5 0, transparent 38%),
+    radial-gradient(circle at bottom right, #c9a98c 0, transparent 35%),
+    #f5eee6;
+      color: #49372b;
+  background: #f5eee6;
+}
+}

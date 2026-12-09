@@ -22,7 +22,8 @@ const App = () => {
   function addPhoto(data) {
 
     data.id = photos.length + 1
-    setPhotos((ph) => ([
+    setPhotos((ph) => 
+      ([
       data, ...ph
     ]))
     setIsModalActivce(false)
