@@ -6,6 +6,9 @@ const Form = ({ addPhoto,closeModal,editPhoto,updatePhoto }) => {
         title: editPhoto?.title,
         thumbnailUrl: editPhoto?.thumbnailUrl
     })
+
+
+    
     function handleChange(e) {
         const { name, value } = e.target
 
@@ -14,6 +17,8 @@ const Form = ({ addPhoto,closeModal,editPhoto,updatePhoto }) => {
             [name]: value
         }))
     }
+
+
 
     function handleSubmit(e) {
         e.preventDefault()
@@ -30,6 +35,9 @@ const Form = ({ addPhoto,closeModal,editPhoto,updatePhoto }) => {
 
             addPhoto(formData)
         }
+
+
+
     }
     return (
         <div style={{
@@ -83,3 +91,4 @@ const Form = ({ addPhoto,closeModal,editPhoto,updatePhoto }) => {
 }
 
 export default Form
+
