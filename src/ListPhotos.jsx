@@ -8,10 +8,10 @@ const ListPhotos = ({ photos,delelePhoto,setEditPhoto }) => {
         setEditPhoto(phto)
     }
     return (
-        <div style={{ display: "flex", flexWrap: "wrap", gap: "20px" }}>
+        <div style={{ display: "flex" , flexWrap: "wrap" , gap: "20px" }}>
             {photos.map((data) => (
                 <div
-                    key={data.id}
+                    key= {data.id}
                     style={{
                         width: "200px",
                         padding: "10px",

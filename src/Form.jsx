@@ -1,6 +1,7 @@
 import React, { useState } from 'react'
 
-const Form = ({ addPhoto,closeModal,editPhoto,updatePhoto }) => {
+const Form = ({ addPhoto , closeModal , editPhoto  ,  updatePhoto }) => 
+    {
 
     const [formData, setFormData] = useState({
         title: editPhoto?.title,
@@ -41,15 +42,15 @@ const Form = ({ addPhoto,closeModal,editPhoto,updatePhoto }) => {
     }
     return (
         <div style={{
-            position: "fixed",
-            inset: 0,
-            display: "flex",
-            justifyContent: "center",
-            alignItems: "center",
-            backgroundColor: "rgba(0,0,0,0.5)"
+            position:  "fixed",
+            inset:  0 ,
+            display: "flex" ,
+            justifyContent: "center" ,
+            alignItems: "center" ,
+            backgroundColor:  "rgba(0,0,0,0.5)"
         }}>
             <form
-                onSubmit={handleSubmit}
+                onSubmit= {handleSubmit}
                 style={{
                     background: "white",
                     padding: "25px",

@@ -28,7 +28,9 @@ const App = () => {
     setIsModalActivce(false)
   }
 
-  function updatePhoto(updatedData){
+  function updatePhoto(updatedData)
+  
+  {
     updatedData.id= editPhoto.id
     const ind=photos.findIndex(p=>p.id==editPhoto.id)
     photos.splice(ind,1,updatedData)
@@ -36,12 +38,16 @@ const App = () => {
     setEditPhoto({})
   }
 
-  function delelePhoto(id) {
+  function delelePhoto(id)
+  
+  {
     const phs = photos.filter(p => p.id != id)
     setPhotos(phs)
   }
 
-  function closeModal() {
+  function closeModal() 
+  
+  {
     setIsModalActivce(false)
     setEditPhoto({})
   }
@@ -51,7 +57,7 @@ const App = () => {
       <h2>Album</h2>
       <button onClick={() => setIsModalActivce(true)}>Add</button>
       {
-        isModalActive && <Form addPhoto={addPhoto} closeModal={closeModal} />
+        isModalActive && <Form addPhoto =  {addPhoto} closeModal = {closeModal}  />
       }
       {
         editPhoto.id && <Form
@@ -63,9 +69,9 @@ const App = () => {
       <br />
       <br />
       <ListPhotos
-        photos={photos}
-        delelePhoto={delelePhoto}
-        setEditPhoto={setEditPhoto}
+        photos= {photos}
+        delelePhoto= {delelePhoto}
+        setEditPhoto= {setEditPhoto}
       />
     </div>
   )
