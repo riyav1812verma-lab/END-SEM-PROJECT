@@ -68,7 +68,7 @@ const Form = ({ addPhoto,closeModal,editPhoto,updatePhoto }) => {
                     placeholder="Enter thumbnail"
                     value={formData?.thumbnailUrl}
                     style={{ width: "100%", padding: "8px", marginBottom: "10px", boxSizing: "border-box" }}
-                />
+                />g
 
                 <button type="submit" style={{ padding: "8px 20px", cursor: "pointer" }}>
                     {editPhoto?.id?'Edit':'Add'}

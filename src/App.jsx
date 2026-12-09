@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import ListPhotos from './ListPhotos'
-import Form from './FORM'
+import Form from './Form'
 
 const App = () => {
   const [photos, setPhotos] = useState([])
